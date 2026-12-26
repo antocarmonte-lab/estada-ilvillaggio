@@ -1,1 +1,668 @@
-<html><head><meta content="text/html; charset=UTF-8" http-equiv="content-type"><style type="text/css">ol{margin:0;padding:0}table td,table th{padding:0}.c1{color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:"Arial";font-style:normal}.c0{padding-top:0pt;padding-bottom:0pt;line-height:1.15;orphans:2;widows:2;text-align:left}.c3{background-color:#ffffff;max-width:451.4pt;padding:72pt 72pt 72pt 72pt}.c2{height:11pt}.title{padding-top:0pt;color:#000000;font-size:26pt;padding-bottom:3pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;orphans:2;widows:2;text-align:left}.subtitle{padding-top:0pt;color:#666666;font-size:15pt;padding-bottom:16pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;orphans:2;widows:2;text-align:left}li{color:#000000;font-size:11pt;font-family:"Arial"}p{margin:0;color:#000000;font-size:11pt;font-family:"Arial"}h1{padding-top:20pt;color:#000000;font-size:20pt;padding-bottom:6pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;orphans:2;widows:2;text-align:left}h2{padding-top:18pt;color:#000000;font-size:16pt;padding-bottom:6pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;orphans:2;widows:2;text-align:left}h3{padding-top:16pt;color:#434343;font-size:14pt;padding-bottom:4pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;orphans:2;widows:2;text-align:left}h4{padding-top:14pt;color:#666666;font-size:12pt;padding-bottom:4pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;orphans:2;widows:2;text-align:left}h5{padding-top:12pt;color:#666666;font-size:11pt;padding-bottom:4pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;orphans:2;widows:2;text-align:left}h6{padding-top:12pt;color:#666666;font-size:11pt;padding-bottom:4pt;font-family:"Arial";line-height:1.15;page-break-after:avoid;font-style:italic;orphans:2;widows:2;text-align:left}</style></head><body class="c3 doc-content"><p class="c0"><span class="c1">&lt;!DOCTYPE html&gt;</span></p><p class="c0"><span class="c1">&lt;html lang=&quot;pt-BR&quot;&gt;</span></p><p class="c0"><span class="c1">&lt;head&gt;</span></p><p class="c0"><span class="c1">&nbsp; &lt;meta charset=&quot;UTF-8&quot; /&gt;</span></p><p class="c0"><span class="c1">&nbsp; &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;</span></p><p class="c0"><span class="c1">&nbsp; &lt;title&gt;Estada &mdash; Pousada Il Villaggio&lt;/title&gt;</span></p><p class="c0"><span class="c1">&nbsp; &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &lt;style&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; :root {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; --bg: #F6F4EF;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; --surface: #FFFFFF;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; --text: #222320;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; --muted: #666862;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; --accent: #3F4E3C;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; --accent-soft: #E9EDE7;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; --border: #E3DFD5;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; --radius: 18px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; body {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: #E8E5DE;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; color: var(--text);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-family: &#39;Inter&#39;, sans-serif;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; justify-content: center;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; min-height: 100vh;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .app {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; width: 100%;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; max-width: 440px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: var(--bg);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; min-height: 100vh;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding-bottom: 96px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; box-shadow: 0 20px 50px rgba(0,0,0,0.12);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; position: relative;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; /* Carrossel de 3 fotos no topo */</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .carousel-wrap {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; position: relative;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; height: 290px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; overflow: hidden;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .carousel {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; overflow-x: auto;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; scroll-snap-type: x mandatory;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; height: 100%;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; scrollbar-width: none;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .carousel::-webkit-scrollbar { display: none; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .slide {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; min-width: 100%;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; height: 100%;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; scroll-snap-align: start;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background-size: cover;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background-position: center;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .hero-overlay {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; position: absolute;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; inset: 0;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: linear-gradient(180deg, rgba(20,25,18,0.38) 0%, rgba(20,25,18,0.12) 45%, rgba(20,25,18,0.78) 100%);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; pointer-events: none;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; flex-direction: column;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; justify-content: space-between;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 18px 20px 44px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; color: #fff;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .topbar {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; justify-content: space-between;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; align-items: center;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; pointer-events: auto;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .brand {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-family: &#39;Cormorant Garamond&#39;, serif;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-size: 22px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; letter-spacing: 0.04em;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-weight: 700;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: rgba(0,0,0,0.32);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; backdrop-filter: blur(6px);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 4px 12px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 999px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .langs {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; gap: 4px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: rgba(0,0,0,0.34);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; backdrop-filter: blur(6px);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 4px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 999px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .lang-btn {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border: none;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: transparent;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; color: #fff;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-size: 11px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-weight: 600;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 5px 9px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 999px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; cursor: pointer;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .lang-btn.active { background: #fff; color: var(--text); }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .hero-info h1 {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-family: &#39;Cormorant Garamond&#39;, serif;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-size: 33px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; line-height: 1.05;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; margin-bottom: 5px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .hero-info p { font-size: 13px; opacity: 0.94; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .location-pill {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: inline-block;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; margin-top: 8px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: rgba(255,255,255,0.2);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; backdrop-filter: blur(6px);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-size: 11px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-weight: 500;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 4px 10px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 999px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .swipe-hint {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; position: absolute;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; bottom: 48px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; right: 18px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: rgba(0,0,0,0.38);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; color: #fff;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-size: 10.5px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 4px 9px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 999px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; backdrop-filter: blur(6px);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; pointer-events: none;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .content { padding: 0 18px; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .wifi-card {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: var(--surface);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border: 1px solid var(--border);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: var(--radius);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 14px 16px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; justify-content: space-between;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; align-items: center;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; margin-top: -28px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; position: relative;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; z-index: 2;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; box-shadow: 0 8px 24px rgba(0,0,0,0.06);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .wifi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; }</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .wifi-name { font-size: 15px; font-weight: 600; margin-top: 2px; }</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .wifi-pass { font-size: 13px; color: var(--muted); }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .btn-copy {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: var(--accent);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; color: #fff;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border: none;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 12px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 10px 14px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-size: 13px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-weight: 600;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; cursor: pointer;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .quick-card {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: var(--surface);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border: 1px solid var(--border);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 16px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 14px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; text-decoration: none;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; color: var(--text);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; flex-direction: column;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; gap: 6px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .quick-card .icon { font-size: 20px; }</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .quick-card strong { font-size: 14px; }</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .quick-card span { font-size: 12px; color: var(--muted); line-height: 1.3; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .call-strip {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; align-items: center;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; justify-content: space-between;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: var(--surface);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border: 1px solid var(--border);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 14px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 11px 14px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; margin-top: 10px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; text-decoration: none;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; color: var(--text);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-size: 13px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .call-strip span { color: var(--muted); font-size: 12px; }</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .call-strip strong { color: var(--accent); }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .section-title {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-family: &#39;Cormorant Garamond&#39;, serif;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-size: 24px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; margin: 24px 0 10px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; color: var(--text);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .list-card {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: var(--surface);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border: 1px solid var(--border);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: var(--radius);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; overflow: hidden;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .item { padding: 14px 16px; border-bottom: 1px solid var(--border); }</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .item:last-child { border-bottom: none; }</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .item strong { display: block; font-size: 14px; margin-bottom: 3px; }</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .item p { font-size: 13px; color: var(--muted); line-height: 1.45; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .badge {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: inline-block;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: var(--accent-soft);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; color: var(--accent);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-size: 11px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-weight: 600;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 3px 8px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 999px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; margin-bottom: 5px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .chat-bar {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; position: fixed;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; bottom: 14px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; left: 50%;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; transform: translateX(-50%);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; width: calc(100% - 28px);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; max-width: 412px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: var(--accent);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; color: #fff;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border: none;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 999px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 14px 18px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; justify-content: space-between;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; align-items: center;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-size: 14px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-weight: 600;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; box-shadow: 0 10px 26px rgba(63,78,60,0.35);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; cursor: pointer;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; z-index: 20;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .chat-modal {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; position: fixed;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; inset: 0;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: rgba(0,0,0,0.45);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: none;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; align-items: flex-end;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; justify-content: center;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; z-index: 30;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .chat-modal.open { display: flex; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .chat-sheet {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; width: 100%;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; max-width: 440px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: var(--bg);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 24px 24px 0 0;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; height: 76vh;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; flex-direction: column;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; overflow: hidden;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .chat-header {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: var(--surface);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 14px 18px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-bottom: 1px solid var(--border);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; justify-content: space-between;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; align-items: center;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .chat-header strong { font-size: 15px; }</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .chat-header span { display: block; font-size: 12px; color: var(--muted); }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .close-btn {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: var(--accent-soft);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; color: var(--accent);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border: none;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; width: 32px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; height: 32px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 50%;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-size: 18px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; cursor: pointer;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .chat-messages {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; flex: 1;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 16px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; overflow-y: auto;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; flex-direction: column;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; gap: 10px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .msg {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; max-width: 85%;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 10px 13px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 14px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-size: 13.5px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; line-height: 1.4;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .msg.bot { background: var(--surface); border: 1px solid var(--border); align-self: flex-start; }</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .msg.user { background: var(--accent); color: #fff; align-self: flex-end; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .suggestions { display: flex; gap: 6px; overflow-x: auto; padding: 0 16px 10px; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .chip {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; white-space: nowrap;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border: 1px solid var(--border);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: var(--surface);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; color: var(--text);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 6px 11px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 999px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-size: 12px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; cursor: pointer;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .chat-input {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; display: flex;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; gap: 8px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 12px 14px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: var(--surface);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-top: 1px solid var(--border);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .chat-input input {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; flex: 1;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border: 1px solid var(--border);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 999px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 10px 14px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-size: 14px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; outline: none;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; .chat-input button {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; background: var(--accent);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; color: #fff;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border: none;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; border-radius: 999px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; padding: 0 16px;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; font-weight: 600;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; cursor: pointer;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; }</span></p><p class="c0"><span class="c1">&nbsp; &lt;/style&gt;</span></p><p class="c0"><span class="c1">&lt;/head&gt;</span></p><p class="c0"><span class="c1">&lt;body&gt;</span></p><p class="c0"><span class="c1">&nbsp; &lt;div class=&quot;app&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &lt;div class=&quot;carousel-wrap&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;carousel&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;!-- Depois troque as URLs pelas 3 fotos reais da pousada (ex: fachada, apartamento e caf&eacute;/chal&eacute;) --&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;slide&quot; style=&quot;background-image:url(&#39;https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&amp;fit=crop&amp;w=900&amp;q=80&#39;)&quot;&gt;&lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;slide&quot; style=&quot;background-image:url(&#39;https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&amp;fit=crop&amp;w=900&amp;q=80&#39;)&quot;&gt;&lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;slide&quot; style=&quot;background-image:url(&#39;https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&amp;fit=crop&amp;w=900&amp;q=80&#39;)&quot;&gt;&lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;swipe-hint&quot;&gt;3 fotos &middot; arraste &rarr;&lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;hero-overlay&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;topbar&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;brand&quot;&gt;Estada&lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;langs&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;lang-btn active&quot; onclick=&quot;setLang(&#39;pt&#39;, this)&quot;&gt;PT&lt;/button&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;lang-btn&quot; onclick=&quot;setLang(&#39;en&#39;, this)&quot;&gt;EN&lt;/button&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;lang-btn&quot; onclick=&quot;setLang(&#39;es&#39;, this)&quot;&gt;ES&lt;/button&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;hero-info&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;h1&gt;Il Villaggio&lt;/h1&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p id=&quot;subtitle&quot;&gt;Santo Ant&ocirc;nio do Pinhal, SP &middot; Guia do h&oacute;spede&lt;/p&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;location-pill&quot; id=&quot;loc-pill&quot;&gt;&#128205; No centro &middot; a poucos passos dos restaurantes&lt;/span&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &lt;div class=&quot;content&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;wifi-card&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;wifi-label&quot;&gt;Wi-Fi&lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;wifi-name&quot;&gt;Rede: vilagio&lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;wifi-pass&quot;&gt;&lt;span id=&quot;wifi-pass-label&quot;&gt;Senha&lt;/span&gt;: &lt;strong&gt;vill1300&lt;/strong&gt;&lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;btn-copy&quot; id=&quot;copy-btn&quot; onclick=&quot;copyWifi()&quot;&gt;Copiar&lt;/button&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;grid&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;quick-card&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;icon&quot;&gt;&#128718;&#65039;&lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;strong id=&quot;t-desk&quot;&gt;Balc&atilde;o / Reservas&lt;/strong&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span id=&quot;t-desk-desc&quot;&gt;Todos os dias:&lt;br&gt;7h &agrave;s 20h&lt;/span&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;a class=&quot;quick-card&quot; href=&quot;https://maps.google.com/?q=Av.+Antonio+Joaquim+de+Oliveira,+220+-+Centro,+Santo+Antonio+do+Pinhal+-+SP&quot; target=&quot;_blank&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;icon&quot;&gt;&#128205;&lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;strong id=&quot;t-map&quot;&gt;Como chegar&lt;/strong&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span id=&quot;t-map-desc&quot;&gt;Av. Antonio Joaquim de Oliveira, 220&lt;/span&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/a&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;quick-card&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;icon&quot;&gt;&#128338;&lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;strong id=&quot;t-checkin&quot;&gt;Check-in / Out&lt;/strong&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span id=&quot;t-checkin-desc&quot;&gt;Entrada: 14h&lt;br&gt;Sa&iacute;da: 12h&lt;/span&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;a class=&quot;quick-card&quot; href=&quot;https://wa.me/5512996082421&quot; target=&quot;_blank&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;icon&quot;&gt;&#128172;&lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;strong&gt;WhatsApp&lt;/strong&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span&gt;+55 12 99608-2421&lt;/span&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/a&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;a class=&quot;call-strip&quot; href=&quot;tel:+551236661300&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;span id=&quot;t-phone-label&quot;&gt;&#128222; Telefone fixo da recep&ccedil;&atilde;o&lt;/span&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;strong&gt;(12) 3666-1300&lt;/strong&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;/a&gt;</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;h2 class=&quot;section-title&quot; id=&quot;t-house&quot;&gt;Guia da Pousada&lt;/h2&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;list-card&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;item&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;strong id=&quot;t-breakfast&quot;&gt;Caf&eacute; da manh&atilde;&lt;/strong&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p id=&quot;t-breakfast-desc&quot;&gt;Servido todos os dias das 8h &agrave;s 11h no sal&atilde;o na &aacute;rea de jardim.&lt;/p&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;item&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;strong id=&quot;t-desk-info&quot;&gt;Atendimento e reservas no balc&atilde;o&lt;/strong&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p id=&quot;t-desk-info-desc&quot;&gt;Nosso balc&atilde;o atende das 7h &agrave;s 20h para reservas, informa&ccedil;&otilde;es de passeios e apoio durante a estadia.&lt;/p&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;item&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;strong id=&quot;t-chalets&quot;&gt;Para h&oacute;spedes dos Chal&eacute;s&lt;/strong&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p id=&quot;t-chalets-desc&quot;&gt;Os chal&eacute;s contam com sala de estar com lareira e cozinha americana. Precisando de lenha ou apoio, &eacute; s&oacute; chamar na recep&ccedil;&atilde;o.&lt;/p&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;item&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;strong id=&quot;t-rules&quot;&gt;Regras e conviv&ecirc;ncia&lt;/strong&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p id=&quot;t-rules-desc&quot;&gt;Hor&aacute;rio de sil&ecirc;ncio a partir das 22h para garantir o descanso de todos os h&oacute;spedes.&lt;/p&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;h2 class=&quot;section-title&quot; id=&quot;t-local&quot;&gt;Curadoria Santo Ant&ocirc;nio&lt;/h2&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;list-card&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;item&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;badge&quot; id=&quot;b-walk&quot;&gt;A p&eacute; pelo Centro&lt;/span&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;strong&gt;Restaurantes e com&eacute;rcio local&lt;/strong&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p&gt;Voc&ecirc; est&aacute; na avenida principal: em poucos passos encontra restaurantes (truta e fondue), lojinhas, mercado e farm&aacute;cia.&lt;/p&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;item&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;badge&quot; id=&quot;b-car&quot;&gt;De carro&lt;/span&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;strong&gt;Pico Agudo &amp; caf&eacute;s&lt;/strong&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;p&gt;Ideal para o p&ocirc;r do sol com vista 360&deg; da Mantiqueira e caf&eacute;s artesanais na estrada do Bairro dos Mellos.&lt;/p&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &lt;/div&gt;</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &lt;button class=&quot;chat-bar&quot; onclick=&quot;toggleChat(true)&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &lt;span id=&quot;t-ask&quot;&gt;&#10024; Pergunte ao assistente 24h&lt;/span&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &lt;span&gt;Abrir &rarr;&lt;/span&gt;</span></p><p class="c0"><span class="c1">&nbsp; &lt;/button&gt;</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &lt;div class=&quot;chat-modal&quot; id=&quot;chatModal&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &lt;div class=&quot;chat-sheet&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;chat-header&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;strong&gt;Assistente Il Villaggio&lt;/strong&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span&gt;Powered by Estada &middot; Guia 24h&lt;/span&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;close-btn&quot; onclick=&quot;toggleChat(false)&quot;&gt;&times;&lt;/button&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;chat-messages&quot; id=&quot;messages&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;msg bot&quot;&gt;Ol&aacute;! Sou o assistente da &lt;strong&gt;Pousada Il Villaggio&lt;/strong&gt;. Pode me perguntar sobre o caf&eacute; da manh&atilde; no jardim, Wi-Fi, balc&atilde;o/reservas, chal&eacute;s ou dicas de Santo Ant&ocirc;nio do Pinhal.&lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;suggestions&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;chip&quot; onclick=&quot;quickAsk(&#39;Onde e que horas &eacute; o caf&eacute; da manh&atilde;?&#39;)&quot;&gt;Caf&eacute; da manh&atilde;&lt;/button&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;chip&quot; onclick=&quot;quickAsk(&#39;Qual a senha do Wi-Fi?&#39;)&quot;&gt;Wi-Fi&lt;/button&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;chip&quot; onclick=&quot;quickAsk(&#39;Qual o endere&ccedil;o da pousada?&#39;)&quot;&gt;Endere&ccedil;o&lt;/button&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;chip&quot; onclick=&quot;quickAsk(&#39;Qual o hor&aacute;rio do balc&atilde;o?&#39;)&quot;&gt;Balc&atilde;o&lt;/button&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;div class=&quot;chat-input&quot;&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;input id=&quot;chatInput&quot; type=&quot;text&quot; placeholder=&quot;Digite sua d&uacute;vida...&quot; onkeypress=&quot;if(event.key===&#39;Enter&#39;) sendMsg()&quot; /&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; &lt;button onclick=&quot;sendMsg()&quot;&gt;Enviar&lt;/button&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &lt;/div&gt;</span></p><p class="c0"><span class="c1">&nbsp; &lt;/div&gt;</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &lt;script&gt;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; const texts = {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; pt: {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; subtitle: &quot;Santo Ant&ocirc;nio do Pinhal, SP &middot; Guia do h&oacute;spede&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; locPill: &quot;&#128205; No centro &middot; a poucos passos dos restaurantes&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; wifiPassLabel: &quot;Senha&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; copy: &quot;Copiar&quot;, copied: &quot;Copiado!&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; desk: &quot;Balc&atilde;o / Reservas&quot;, deskDesc: &quot;Todos os dias:&lt;br&gt;7h &agrave;s 20h&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; map: &quot;Como chegar&quot;, mapDesc: &quot;Av. Antonio Joaquim de Oliveira, 220&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; checkin: &quot;Check-in / Out&quot;, checkinDesc: &quot;Entrada: 14h&lt;br&gt;Sa&iacute;da: 12h&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; phoneLabel: &quot;&#128222; Telefone fixo da recep&ccedil;&atilde;o&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; house: &quot;Guia da Pousada&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; breakfast: &quot;Caf&eacute; da manh&atilde;&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; breakfastDesc: &quot;Servido todos os dias das 8h &agrave;s 11h no sal&atilde;o na &aacute;rea de jardim.&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; deskInfo: &quot;Atendimento e reservas no balc&atilde;o&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; deskInfoDesc: &quot;Nosso balc&atilde;o atende das 7h &agrave;s 20h para reservas, informa&ccedil;&otilde;es de passeios e apoio durante a estadia.&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; chalets: &quot;Para h&oacute;spedes dos Chal&eacute;s&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; chaletsDesc: &quot;Os chal&eacute;s contam com sala de estar com lareira e cozinha americana. Precisando de lenha ou apoio, &eacute; s&oacute; chamar na recep&ccedil;&atilde;o.&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; rules: &quot;Regras e conviv&ecirc;ncia&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; rulesDesc: &quot;Hor&aacute;rio de sil&ecirc;ncio a partir das 22h para garantir o descanso de todos os h&oacute;spedes.&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; local: &quot;Curadoria Santo Ant&ocirc;nio&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; bWalk: &quot;A p&eacute; pelo Centro&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; bCar: &quot;De carro&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; ask: &quot;&#10024; Pergunte ao assistente 24h&quot;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; },</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; en: {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; subtitle: &quot;Santo Ant&ocirc;nio do Pinhal, SP &middot; Guest guide&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; locPill: &quot;&#128205; Downtown &middot; steps from restaurants &amp; shops&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; wifiPassLabel: &quot;Password&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; copy: &quot;Copy&quot;, copied: &quot;Copied!&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; desk: &quot;Front Desk / Bookings&quot;, deskDesc: &quot;Daily:&lt;br&gt;7:00 AM &ndash; 8:00 PM&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; map: &quot;Directions&quot;, mapDesc: &quot;Av. Antonio Joaquim de Oliveira, 220&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; checkin: &quot;Check-in / Out&quot;, checkinDesc: &quot;In: 2:00 PM&lt;br&gt;Out: 12:00 PM&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; phoneLabel: &quot;&#128222; Front desk landline&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; house: &quot;Inn Guide&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; breakfast: &quot;Breakfast&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; breakfastDesc: &quot;Served daily from 8:00 AM to 11:00 AM in the garden lounge.&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; deskInfo: &quot;Front desk &amp; reservations&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; deskInfoDesc: &quot;Our front desk is open from 7:00 AM to 8:00 PM for reservations, local tips, and guest support.&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; chalets: &quot;For Chalet guests&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; chaletsDesc: &quot;Our chalets include a living room with fireplace and kitchenette. Ask the front desk if you need firewood or assistance.&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; rules: &quot;House Rules&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; rulesDesc: &quot;Quiet hours start at 10:00 PM so everyone can rest comfortably.&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; local: &quot;Local Curation&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; bWalk: &quot;Walking distance&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; bCar: &quot;By car&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; ask: &quot;&#10024; Ask the 24/7 assistant&quot;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; },</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; es: {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; subtitle: &quot;Santo Ant&ocirc;nio do Pinhal, SP &middot; Gu&iacute;a del hu&eacute;sped&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; locPill: &quot;&#128205; En el centro &middot; a pasos de restaurantes&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; wifiPassLabel: &quot;Contrase&ntilde;a&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; copy: &quot;Copiar&quot;, copied: &quot;&iexcl;Copiado!&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; desk: &quot;Mostrador / Reservas&quot;, deskDesc: &quot;Todos los d&iacute;as:&lt;br&gt;7h a 20h&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; map: &quot;C&oacute;mo llegar&quot;, mapDesc: &quot;Av. Antonio Joaquim de Oliveira, 220&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; checkin: &quot;Check-in / Out&quot;, checkinDesc: &quot;Entrada: 14h&lt;br&gt;Salida: 12h&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; phoneLabel: &quot;&#128222; Tel&eacute;fono fijo de recepci&oacute;n&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; house: &quot;Gu&iacute;a de la Posada&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; breakfast: &quot;Desayuno&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; breakfastDesc: &quot;Servido todos los d&iacute;as de 8h a 11h en el sal&oacute;n del &aacute;rea de jard&iacute;n.&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; deskInfo: &quot;Atenci&oacute;n y reservas en el mostrador&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; deskInfoDesc: &quot;Nuestro mostrador atiende de 7h a 20h para reservas, informaci&oacute;n de paseos y apoyo durante la estad&iacute;a.&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; chalets: &quot;Para hu&eacute;spedes de los Chalets&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; chaletsDesc: &quot;Los chalets cuentan con sala de estar con chimenea y cocina americana. Si necesitas le&ntilde;a o ayuda, consulta en recepci&oacute;n.&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; rules: &quot;Reglas de convivencia&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; rulesDesc: &quot;Horario de silencio a partir de las 22h para el descanso de todos los hu&eacute;spedes.&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; local: &quot;Recomendaciones Locales&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; bWalk: &quot;A pie por el Centro&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; bCar: &quot;En auto&quot;,</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; &nbsp; ask: &quot;&#10024; Pregunta al asistente 24h&quot;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; }</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; };</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; let currentLang = &#39;pt&#39;;</span></p><p class="c0 c2"><span class="c1"></span></p><p class="c0"><span class="c1">&nbsp; &nbsp; function setLang(lang, btn) {</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; currentLang = lang;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; document.querySelectorAll(&#39;.lang-btn&#39;).forEach(b =&gt; b.classList.remove(&#39;active&#39;));</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; btn.classList.add(&#39;active&#39;);</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; const t = texts[lang];</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; document.getElementById(&#39;subtitle&#39;).textContent = t.subtitle;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; document.getElementById(&#39;loc-pill&#39;).textContent = t.locPill;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; document.getElementById(&#39;wifi-pass-label&#39;).textContent = t.wifiPassLabel;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; document.getElementById(&#39;copy-btn&#39;).textContent = t.copy;</span></p><p class="c0"><span class="c1">&nbsp; &nbsp; &nbsp; document.getElementById(&#39;t-desk&#39;).textContent = t.desk;</span></p></body></html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Estada — Pousada Il Villaggio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F6F4EF;
+      --surface: #FFFFFF;
+      --text: #222320;
+      --muted: #666862;
+      --accent: #3F4E3C;
+      --accent-soft: #E9EDE7;
+      --border: #E3DFD5;
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      background: #E8E5DE;
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 440px;
+      background: var(--bg);
+      min-height: 100vh;
+      padding-bottom: 96px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+      position: relative;
+    }
+
+    /* Carrossel de 3 fotos no topo */
+    .carousel-wrap {
+      position: relative;
+      height: 290px;
+      overflow: hidden;
+    }
+
+    .carousel {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      height: 100%;
+      scrollbar-width: none;
+    }
+
+    .carousel::-webkit-scrollbar { display: none; }
+
+    .slide {
+      min-width: 100%;
+      height: 100%;
+      scroll-snap-align: start;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(20,25,18,0.38) 0%, rgba(20,25,18,0.12) 45%, rgba(20,25,18,0.78) 100%);
+      pointer-events: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 18px 20px 44px;
+      color: #fff;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: auto;
+    }
+
+    .brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      letter-spacing: 0.04em;
+      font-weight: 700;
+      background: rgba(0,0,0,0.32);
+      backdrop-filter: blur(6px);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .langs {
+      display: flex;
+      gap: 4px;
+      background: rgba(0,0,0,0.34);
+      backdrop-filter: blur(6px);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 5px 9px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .lang-btn.active { background: #fff; color: var(--text); }
+
+    .hero-info h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 33px;
+      line-height: 1.05;
+      margin-bottom: 5px;
+    }
+
+    .hero-info p { font-size: 13px; opacity: 0.94; }
+
+    .location-pill {
+      display: inline-block;
+      margin-top: 8px;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(6px);
+      font-size: 11px;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .swipe-hint {
+      position: absolute;
+      bottom: 48px;
+      right: 18px;
+      background: rgba(0,0,0,0.38);
+      color: #fff;
+      font-size: 10.5px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      backdrop-filter: blur(6px);
+      pointer-events: none;
+    }
+
+    .content { padding: 0 18px; }
+
+    .wifi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: -28px;
+      position: relative;
+      z-index: 2;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    }
+
+    .wifi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; }
+    .wifi-name { font-size: 15px; font-weight: 600; margin-top: 2px; }
+    .wifi-pass { font-size: 13px; color: var(--muted); }
+
+    .btn-copy {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+
+    .quick-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      text-decoration: none;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .quick-card .icon { font-size: 20px; }
+    .quick-card strong { font-size: 14px; }
+    .quick-card span { font-size: 12px; color: var(--muted); line-height: 1.3; }
+
+    .call-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 11px 14px;
+      margin-top: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 13px;
+    }
+
+    .call-strip span { color: var(--muted); font-size: 12px; }
+    .call-strip strong { color: var(--accent); }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      margin: 24px 0 10px;
+      color: var(--text);
+    }
+
+    .list-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .item { padding: 14px 16px; border-bottom: 1px solid var(--border); }
+    .item:last-child { border-bottom: none; }
+    .item strong { display: block; font-size: 14px; margin-bottom: 3px; }
+    .item p { font-size: 13px; color: var(--muted); line-height: 1.45; }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin-bottom: 5px;
+    }
+
+    .chat-bar {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 28px);
+      max-width: 412px;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: 0 10px 26px rgba(63,78,60,0.35);
+      cursor: pointer;
+      z-index: 20;
+    }
+
+    .chat-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.45);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      z-index: 30;
+    }
+
+    .chat-modal.open { display: flex; }
+
+    .chat-sheet {
+      width: 100%;
+      max-width: 440px;
+      background: var(--bg);
+      border-radius: 24px 24px 0 0;
+      height: 76vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .chat-header {
+      background: var(--surface);
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .chat-header strong { font-size: 15px; }
+    .chat-header span { display: block; font-size: 12px; color: var(--muted); }
+
+    .close-btn {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .chat-messages {
+      flex: 1;
+      padding: 16px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .msg {
+      max-width: 85%;
+      padding: 10px 13px;
+      border-radius: 14px;
+      font-size: 13.5px;
+      line-height: 1.4;
+    }
+
+    .msg.bot { background: var(--surface); border: 1px solid var(--border); align-self: flex-start; }
+    .msg.user { background: var(--accent); color: #fff; align-self: flex-end; }
+
+    .suggestions { display: flex; gap: 6px; overflow-x: auto; padding: 0 16px 10px; }
+
+    .chip {
+      white-space: nowrap;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .chat-input {
+      display: flex;
+      gap: 8px;
+      padding: 12px 14px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+    }
+
+    .chat-input input {
+      flex: 1;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 10px 14px;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .chat-input button {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 0 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="carousel-wrap">
+      <div class="carousel">
+        <!-- Depois troque as URLs pelas 3 fotos reais da pousada (ex: fachada, apartamento e café/chalé) -->
+        <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=900&q=80')"></div>
+      </div>
+      <div class="swipe-hint">3 fotos · arraste →</div>
+      <div class="hero-overlay">
+        <div class="topbar">
+          <div class="brand">Estada</div>
+          <div class="langs">
+            <button class="lang-btn active" onclick="setLang('pt', this)">PT</button>
+            <button class="lang-btn" onclick="setLang('en', this)">EN</button>
+            <button class="lang-btn" onclick="setLang('es', this)">ES</button>
+          </div>
+        </div>
+        <div class="hero-info">
+          <h1>Il Villaggio</h1>
+          <p id="subtitle">Santo Antônio do Pinhal, SP · Guia do hóspede</p>
+          <span class="location-pill" id="loc-pill">📍 No centro · a poucos passos dos restaurantes</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="wifi-card">
+        <div>
+          <div class="wifi-label">Wi-Fi</div>
+          <div class="wifi-name">Rede: vilagio</div>
+          <div class="wifi-pass"><span id="wifi-pass-label">Senha</span>: <strong>vill1300</strong></div>
+        </div>
+        <button class="btn-copy" id="copy-btn" onclick="copyWifi()">Copiar</button>
+      </div>
+
+      <div class="grid">
+        <div class="quick-card">
+          <div class="icon">🛎️</div>
+          <strong id="t-desk">Balcão / Reservas</strong>
+          <span id="t-desk-desc">Todos os dias:<br>7h às 20h</span>
+        </div>
+        <a class="quick-card" href="https://maps.google.com/?q=Av.+Antonio+Joaquim+de+Oliveira,+220+-+Centro,+Santo+Antonio+do+Pinhal+-+SP" target="_blank">
+          <div class="icon">📍</div>
+          <strong id="t-map">Como chegar</strong>
+          <span id="t-map-desc">Av. Antonio Joaquim de Oliveira, 220</span>
+        </a>
+        <div class="quick-card">
+          <div class="icon">🕒</div>
+          <strong id="t-checkin">Check-in / Out</strong>
+          <span id="t-checkin-desc">Entrada: 14h<br>Saída: 12h</span>
+        </div>
+        <a class="quick-card" href="https://wa.me/5512996082421" target="_blank">
+          <div class="icon">💬</div>
+          <strong>WhatsApp</strong>
+          <span>+55 12 99608-2421</span>
+        </a>
+      </div>
+
+      <a class="call-strip" href="tel:+551236661300">
+        <span id="t-phone-label">📞 Telefone fixo da recepção</span>
+        <strong>(12) 3666-1300</strong>
+      </a>
+
+      <h2 class="section-title" id="t-house">Guia da Pousada</h2>
+      <div class="list-card">
+        <div class="item">
+          <strong id="t-breakfast">Café da manhã</strong>
+          <p id="t-breakfast-desc">Servido todos os dias das 8h às 11h no salão na área de jardim.</p>
+        </div>
+        <div class="item">
+          <strong id="t-desk-info">Atendimento e reservas no balcão</strong>
+          <p id="t-desk-info-desc">Nosso balcão atende das 7h às 20h para reservas, informações de passeios e apoio durante a estadia.</p>
+        </div>
+        <div class="item">
+          <strong id="t-chalets">Para hóspedes dos Chalés</strong>
+          <p id="t-chalets-desc">Os chalés contam com sala de estar com lareira e cozinha americana. Precisando de lenha ou apoio, é só chamar na recepção.</p>
+        </div>
+        <div class="item">
+          <strong id="t-rules">Regras e convivência</strong>
+          <p id="t-rules-desc">Horário de silêncio a partir das 22h para garantir o descanso de todos os hóspedes.</p>
+        </div>
+      </div>
+
+      <h2 class="section-title" id="t-local">Curadoria Santo Antônio</h2>
+      <div class="list-card">
+        <div class="item">
+          <span class="badge" id="b-walk">A pé pelo Centro</span>
+          <strong>Restaurantes e comércio local</strong>
+          <p>Você está na avenida principal: em poucos passos encontra restaurantes (truta e fondue), lojinhas, mercado e farmácia.</p>
+        </div>
+        <div class="item">
+          <span class="badge" id="b-car">De carro</span>
+          <strong>Pico Agudo & cafés</strong>
+          <p>Ideal para o pôr do sol com vista 360° da Mantiqueira e cafés artesanais na estrada do Bairro dos Mellos.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="chat-bar" onclick="toggleChat(true)">
+    <span id="t-ask">✨ Pergunte ao assistente 24h</span>
+    <span>Abrir →</span>
+  </button>
+
+  <div class="chat-modal" id="chatModal">
+    <div class="chat-sheet">
+      <div class="chat-header">
+        <div>
+          <strong>Assistente Il Villaggio</strong>
+          <span>Powered by Estada · Guia 24h</span>
+        </div>
+        <button class="close-btn" onclick="toggleChat(false)">×</button>
+      </div>
+      <div class="chat-messages" id="messages">
+        <div class="msg bot">Olá! Sou o assistente da <strong>Pousada Il Villaggio</strong>. Pode me perguntar sobre o café da manhã no jardim, Wi-Fi, balcão/reservas, chalés ou dicas de Santo Antônio do Pinhal.</div>
+      </div>
+      <div class="suggestions">
+        <button class="chip" onclick="quickAsk('Onde e que horas é o café da manhã?')">Café da manhã</button>
+        <button class="chip" onclick="quickAsk('Qual a senha do Wi-Fi?')">Wi-Fi</button>
+        <button class="chip" onclick="quickAsk('Qual o endereço da pousada?')">Endereço</button>
+        <button class="chip" onclick="quickAsk('Qual o horário do balcão?')">Balcão</button>
+      </div>
+      <div class="chat-input">
+        <input id="chatInput" type="text" placeholder="Digite sua dúvida..." onkeypress="if(event.key==='Enter') sendMsg()" />
+        <button onclick="sendMsg()">Enviar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const texts = {
+      pt: {
+        subtitle: "Santo Antônio do Pinhal, SP · Guia do hóspede",
+        locPill: "📍 No centro · a poucos passos dos restaurantes",
+        wifiPassLabel: "Senha",
+        copy: "Copiar", copied: "Copiado!",
+        desk: "Balcão / Reservas", deskDesc: "Todos os dias:<br>7h às 20h",
+        map: "Como chegar", mapDesc: "Av. Antonio Joaquim de Oliveira, 220",
+        checkin: "Check-in / Out", checkinDesc: "Entrada: 14h<br>Saída: 12h",
+        phoneLabel: "📞 Telefone fixo da recepção",
+        house: "Guia da Pousada",
+        breakfast: "Café da manhã",
+        breakfastDesc: "Servido todos os dias das 8h às 11h no salão na área de jardim.",
+        deskInfo: "Atendimento e reservas no balcão",
+        deskInfoDesc: "Nosso balcão atende das 7h às 20h para reservas, informações de passeios e apoio durante a estadia.",
+        chalets: "Para hóspedes dos Chalés",
+        chaletsDesc: "Os chalés contam com sala de estar com lareira e cozinha americana. Precisando de lenha ou apoio, é só chamar na recepção.",
+        rules: "Regras e convivência",
+        rulesDesc: "Horário de silêncio a partir das 22h para garantir o descanso de todos os hóspedes.",
+        local: "Curadoria Santo Antônio",
+        bWalk: "A pé pelo Centro",
+        bCar: "De carro",
+        ask: "✨ Pergunte ao assistente 24h"
+      },
+      en: {
+        subtitle: "Santo Antônio do Pinhal, SP · Guest guide",
+        locPill: "📍 Downtown · steps from restaurants & shops",
+        wifiPassLabel: "Password",
+        copy: "Copy", copied: "Copied!",
+        desk: "Front Desk / Bookings", deskDesc: "Daily:<br>7:00 AM – 8:00 PM",
+        map: "Directions", mapDesc: "Av. Antonio Joaquim de Oliveira, 220",
+        checkin: "Check-in / Out", checkinDesc: "In: 2:00 PM<br>Out: 12:00 PM",
+        phoneLabel: "📞 Front desk landline",
+        house: "Inn Guide",
+        breakfast: "Breakfast",
+        breakfastDesc: "Served daily from 8:00 AM to 11:00 AM in the garden lounge.",
+        deskInfo: "Front desk & reservations",
+        deskInfoDesc: "Our front desk is open from 7:00 AM to 8:00 PM for reservations, local tips, and guest support.",
+        chalets: "For Chalet guests",
+        chaletsDesc: "Our chalets include a living room with fireplace and kitchenette. Ask the front desk if you need firewood or assistance.",
+        rules: "House Rules",
+        rulesDesc: "Quiet hours start at 10:00 PM so everyone can rest comfortably.",
+        local: "Local Curation",
+        bWalk: "Walking distance",
+        bCar: "By car",
+        ask: "✨ Ask the 24/7 assistant"
+      },
+      es: {
+        subtitle: "Santo Antônio do Pinhal, SP · Guía del huésped",
+        locPill: "📍 En el centro · a pasos de restaurantes",
+        wifiPassLabel: "Contraseña",
+        copy: "Copiar", copied: "¡Copiado!",
+        desk: "Mostrador / Reservas", deskDesc: "Todos los días:<br>7h a 20h",
+        map: "Cómo llegar", mapDesc: "Av. Antonio Joaquim de Oliveira, 220",
+        checkin: "Check-in / Out", checkinDesc: "Entrada: 14h<br>Salida: 12h",
+        phoneLabel: "📞 Teléfono fijo de recepción",
+        house: "Guía de la Posada",
+        breakfast: "Desayuno",
+        breakfastDesc: "Servido todos los días de 8h a 11h en el salón del área de jardín.",
+        deskInfo: "Atención y reservas en el mostrador",
+        deskInfoDesc: "Nuestro mostrador atiende de 7h a 20h para reservas, información de paseos y apoyo durante la estadía.",
+        chalets: "Para huéspedes de los Chalets",
+        chaletsDesc: "Los chalets cuentan con sala de estar con chimenea y cocina americana. Si necesitas leña o ayuda, consulta en recepción.",
+        rules: "Reglas de convivencia",
+        rulesDesc: "Horario de silencio a partir de las 22h para el descanso de todos los huéspedes.",
+        local: "Recomendaciones Locales",
+        bWalk: "A pie por el Centro",
+        bCar: "En auto",
+        ask: "✨ Pregunta al asistente 24h"
+      }
+    };
+
+    let currentLang = 'pt';
+
+    function setLang(lang, btn) {
+      currentLang = lang;
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const t = texts[lang];
+      document.getElementById('subtitle').textContent = t.subtitle;
+      document.getElementById('loc-pill').textContent = t.locPill;
+      document.getElementById('wifi-pass-label').textContent = t.wifiPassLabel;
+      document.getElementById('copy-btn').textContent = t.copy;
+      document.getElementById('t-desk').textContent = t.desk;
+      document.getElementById('t-desk-desc').innerHTML = t.deskDesc;
+      document.getElementById('t-map').textContent = t.map;
+      document.getElementById('t-map-desc').textContent = t.mapDesc;
+      document.getElementById('t-checkin').textContent = t.checkin;
+      document.getElementById('t-checkin-desc').innerHTML = t.checkinDesc;
+      document.getElementById('t-phone-label').textContent = t.phoneLabel;
+      document.getElementById('t-house').textContent = t.house;
+      document.getElementById('t-breakfast').textContent = t.breakfast;
+      document.getElementById('t-breakfast-desc').textContent = t.breakfastDesc;
+      document.getElementById('t-desk-info').textContent = t.deskInfo;
+      document.getElementById('t-desk-info-desc').textContent = t.deskInfoDesc;
+      document.getElementById('t-chalets').textContent = t.chalets;
+      document.getElementById('t-chalets-desc').textContent = t.chaletsDesc;
+      document.getElementById('t-rules').textContent = t.rules;
+      document.getElementById('t-rules-desc').textContent = t.rulesDesc;
+      document.getElementById('t-local').textContent = t.local;
+      document.getElementById('b-walk').textContent = t.bWalk;
+      document.getElementById('b-car').textContent = t.bCar;
+      document.getElementById('t-ask').textContent = t.ask;
+    }
+
+    function copyWifi() {
+      navigator.clipboard?.writeText('vill1300');
+      const btn = document.getElementById('copy-btn');
+      btn.textContent = texts[currentLang].copied;
+      setTimeout(() => btn.textContent = texts[currentLang].copy, 1800);
+    }
+
+    function toggleChat(open) {
+      document.getElementById('chatModal').classList.toggle('open', open);
+    }
+
+    function quickAsk(text) {
+      document.getElementById('chatInput').value = text;
+      sendMsg();
+    }
+
+    function getReply(msg) {
+      const q = msg.toLowerCase();
+      if (q.includes('café') || q.includes('cafe') || q.includes('manhã') || q.includes('manha') || q.includes('jardim')) {
+        return "O café da manhã é servido todos os dias das <strong>8h às 11h</strong> no salão na área de jardim.";
+      }
+      if (q.includes('wi-fi') || q.includes('wifi') || q.includes('senha') || q.includes('internet')) {
+        return "A rede Wi-Fi é <strong>vilagio</strong> e a senha é <strong>vill1300</strong>. Você também pode tocar no botão 'Copiar' no topo da página.";
+      }
+      if (q.includes('endereço') || q.includes('endereco') || q.includes('onde') || q.includes('mapa') || q.includes('local')) {
+        return "Ficamos na <strong>Av. Antonio Joaquim de Oliveira, 220 - Centro</strong>, em Santo Antônio do Pinhal — a poucos passos dos restaurantes e do comércio local!";
+      }
+      if (q.includes('balcão') || q.includes('balcao') || q.includes('reserva') || q.includes('recep')) {
+        return "O atendimento no balcão para reservas funciona das <strong>7h às 20h</strong>. Telefone fixo: <strong>(12) 3666-1300</strong>.";
+      }
+      if (q.includes('chalé') || q.includes('chale') || q.includes('lareira') || q.includes('cozinha')) {
+        return "Nossos chalés possuem sala de estar com lareira e cozinha americana. Se precisar de lenha ou ajuda, é só chamar na recepção!";
+      }
+      if (q.includes('check') || q.includes('horário')) {
+        return "O check-in é a partir das <strong>14h</strong> e o check-out até as <strong>12h</strong>. O balcão para reservas atende das <strong>7h às 20h</strong>.";
+      }
+      return "Essa dúvida específica eu prefiro confirmar com a recepção. Você pode chamar no WhatsApp <strong>+55 12 99608-2421</strong> ou ligar no <strong>(12) 3666-1300</strong>!";
+    }
+
+    function sendMsg() {
+      const input = document.getElementById('chatInput');
+      const text = input.value.trim();
+      if (!text) return;
+      const box = document.getElementById('messages');
+      box.innerHTML += `<div class="msg user">${text}</div>`;
+      input.value = '';
+      setTimeout(() => {
+        box.innerHTML += `<div class="msg bot">${getReply(text)}</div>`;
+        box.scrollTop = box.scrollHeight;
+      }, 280);
+      box.scrollTop = box.scrollHeight;
+    }
+  </script>
+</body>
+</html>
